@@ -1,1 +1,1 @@
-Average codeforces enjoyer
+Comparison is the thief of joy
